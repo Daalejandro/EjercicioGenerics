@@ -58,6 +58,7 @@ public class EjemploProductos {
         frutas = bolsa2.listar();
 
 
+
     }
 
 }
